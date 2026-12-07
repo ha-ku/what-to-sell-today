@@ -3837,10 +3837,10 @@ react-hotkeys-hook@^5.4.0:
   resolved "https://registry.yarnpkg.com/react-hotkeys-hook/-/react-hotkeys-hook-5.4.0.tgz#b3adee1c466bdb6a34ee8c5eeab0cf4ffc040ee5"
   integrity sha512-bxbbIOUTiEGzzH65VYuBor2hv1lYYbE5u1+Tv5oMkgUE0WHSTR71Co6OBOBT1/MSj0bMrAPiibWcUVTucLOKGg==
 
-react-intl@^12.2.2:
-  version "12.2.2"
-  resolved "https://registry.yarnpkg.com/react-intl/-/react-intl-12.2.2.tgz#cc2c08209a7977113f8f4d42d0662485c742fe18"
-  integrity sha512-98Cf56W6JvChOHLdqgPi5PenkptaBh364rDbt/bUAHSAdFTVTrwvYYyVUvAxI0IoHTFwtQgHhMuMoYYY7LRdRg==
+react-intl@^12.2.3:
+  version "12.2.3"
+  resolved "https://registry.yarnpkg.com/react-intl/-/react-intl-12.2.3.tgz#2ca146b4ea21911ddb171524c03bcd420e85d2e0"
+  integrity sha512-I/92NzqT4xrBe78r/cRfAjYnaMMI76bI9vriMu3ZOFQUg32bttsQKvbQHuu4cJ7xWK60WAngv/irnx5boDTA3g==
   dependencies:
     "@formatjs/icu-messageformat-parser" "3.5.23"
     "@formatjs/intl" "6.2.1"
