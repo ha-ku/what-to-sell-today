@@ -1649,10 +1649,10 @@
     workbox-webpack-plugin "^6.5.4"
     workbox-window "^6.5.4"
 
-"@next/bundle-analyzer@^16.5.1":
-  version "16.5.1"
-  resolved "https://registry.yarnpkg.com/@next/bundle-analyzer/-/bundle-analyzer-16.5.1.tgz#a07640a941b3d78024d62b4d92817fb20a5a8c40"
-  integrity sha512-fHtq2hGhZwSmftLVjdOSLsSNoAJoeQQf8D4B487pHhBM9XFB1fLhJjVn5QCYeieypPxfAC6+m0ykKTmW3QXiWA==
+"@next/bundle-analyzer@^16.5.3":
+  version "16.5.3"
+  resolved "https://registry.yarnpkg.com/@next/bundle-analyzer/-/bundle-analyzer-16.5.3.tgz#64da39a93d990097b7b33cedb8a06e20b6f0a8de"
+  integrity sha512-ZgP1/apDjEfZoKrQeilguLQNtguzSqk9JnOhm5DBHF5ZEaR1LoKu6dQE8CWfUwHTiBHW/ThmUGNGiA5NCnTibQ==
   dependencies:
     webpack-bundle-analyzer "4.10.1"
 
