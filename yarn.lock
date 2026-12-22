@@ -1604,16 +1604,16 @@
     prop-types "^15.8.1"
     react-is "^19.3.0"
 
-"@mui/x-data-grid@^9.19.0":
-  version "9.19.0"
-  resolved "https://registry.yarnpkg.com/@mui/x-data-grid/-/x-data-grid-9.19.0.tgz#64ff00dfa077703ef61730ef3cb687ffe5733eb7"
-  integrity sha512-nko0LlvOPYJ2zPNya5se2L07t8pO0Ur9CI4U/KNbfmo1tl7YH+PYceKp1DR65C58NQIxNe0g7yMz9580EOxXqA==
+"@mui/x-data-grid@^9.20.0":
+  version "9.20.0"
+  resolved "https://registry.yarnpkg.com/@mui/x-data-grid/-/x-data-grid-9.20.0.tgz#d41f769c912169c6c1c1ff65832c081352652144"
+  integrity sha512-hMRbanEQUlt+YKuGgSSanGIfZRYNDhfJq8gSjxF9ie9CbsEakrsh2JoBX9tA/7Kci3JcfAnzmDZB+ve+OEKJgg==
   dependencies:
     "@babel/runtime" "^7.29.7 || ^8.0.0"
     "@base-ui/utils" "^0.5.0"
     "@mui/utils" "^9.6.0"
     "@mui/x-internals" "9.19.0"
-    "@mui/x-virtualizer" "0.7.7"
+    "@mui/x-virtualizer" "0.8.0"
     clsx "^2.1.1"
     prop-types "^15.8.1"
     use-sync-external-store "^1.7.0"
@@ -1627,10 +1627,10 @@
     "@base-ui/utils" "^0.5.0"
     "@mui/utils" "^9.6.0"
 
-"@mui/x-virtualizer@0.7.7":
-  version "0.7.7"
-  resolved "https://registry.yarnpkg.com/@mui/x-virtualizer/-/x-virtualizer-0.7.7.tgz#77daf368499db7a5cc8e2431b84d79191a949ce1"
-  integrity sha512-4LG7tGPn3ElKX0UVfqGAEPVAwdwarbHEK6gj3qhlXXr0QGVCdQc78dhAys1gDhgC2luwMw7NyKRy3qTneBE+/A==
+"@mui/x-virtualizer@0.8.0":
+  version "0.8.0"
+  resolved "https://registry.yarnpkg.com/@mui/x-virtualizer/-/x-virtualizer-0.8.0.tgz#89748c29cac89633634db3f98f112fe7bed37f30"
+  integrity sha512-CY1lAzEql5YRt1AZHaGykRF3HKXN3KwqSlzBoB3P3+qRXxs80HS59m84coVDva7P5ZxjHmNYDOB5qjq6fZbQWw==
   dependencies:
     "@babel/runtime" "^7.29.7 || ^8.0.0"
     "@base-ui/utils" "^0.5.0"
