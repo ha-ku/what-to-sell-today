@@ -1193,14 +1193,14 @@
   resolved "https://registry.yarnpkg.com/@formatjs/icu-skeleton-parser/-/icu-skeleton-parser-2.1.13.tgz#b51ec5c826b93c34d4e45390a4d32d05c222cf07"
   integrity sha512-IdAJ9NrHn7AF0zqncD9UpxQozTYyJtbwwrZnJMEKVxTcOOXtVkUb2XYTpNOGTAv58NCsk0rjRB9G+i2SvBmGAQ==
 
-"@formatjs/intl@6.2.2":
-  version "6.2.2"
-  resolved "https://registry.yarnpkg.com/@formatjs/intl/-/intl-6.2.2.tgz#13dacc7fa9cf64f9452aeb546483103bc9afdd00"
-  integrity sha512-ZWewwBd+9gEnRr14FJ6JQmt7eg09XpGSbBQffVfVmsvFrh3vuk0STnLm8cg11YNOSJIPUsnbwCV7tD3o3ehbTQ==
+"@formatjs/intl@6.2.3":
+  version "6.2.3"
+  resolved "https://registry.yarnpkg.com/@formatjs/intl/-/intl-6.2.3.tgz#561e38e61c2e4aecfdd77033d66a2eae61141a74"
+  integrity sha512-xvKVZ+qPcl71oWeiHETCiUCoYioxzXkG+qhiFyW+t20za1jb7NvyeQtYifCY2O8LFkb2qydfSXl+aqu1943bsw==
   dependencies:
     "@formatjs/fast-memoize" "3.1.8"
     "@formatjs/icu-messageformat-parser" "3.5.23"
-    intl-messageformat "12.2.2"
+    intl-messageformat "13.0.0"
 
 "@img/colour@^1.1.0":
   version "1.1.0"
@@ -3166,10 +3166,10 @@ internal-slot@^1.0.3, internal-slot@^1.0.4:
     has "^1.0.3"
     side-channel "^1.0.4"
 
-intl-messageformat@12.2.2:
-  version "12.2.2"
-  resolved "https://registry.yarnpkg.com/intl-messageformat/-/intl-messageformat-12.2.2.tgz#d47f0d93c3ec51f0e180254d68e14bc4c029ff78"
-  integrity sha512-tDkCDsIeW9iuvFeowjsbwmGZbYUbnqVkanDlgkzUZl1H5Um7Tp7OJEHNeUpW5MQo5MxEM2XzPt8IZJ5TFv47YQ==
+intl-messageformat@13.0.0:
+  version "13.0.0"
+  resolved "https://registry.yarnpkg.com/intl-messageformat/-/intl-messageformat-13.0.0.tgz#00387c7b38aa75df1bb16957a64240e88a51f4ce"
+  integrity sha512-vsGvnD+9LZNd069hpMX8kOQKFQLcoRoFhnO9bTtDUIG1oaBN1/zhk2XxmDZaEZKO0VTazCfB3MK3P6YL7B3Qrg==
   dependencies:
     "@formatjs/fast-memoize" "3.1.8"
     "@formatjs/icu-messageformat-parser" "3.5.23"
@@ -3908,14 +3908,14 @@ react-hotkeys-hook@^5.4.0:
   resolved "https://registry.yarnpkg.com/react-hotkeys-hook/-/react-hotkeys-hook-5.4.0.tgz#b3adee1c466bdb6a34ee8c5eeab0cf4ffc040ee5"
   integrity sha512-bxbbIOUTiEGzzH65VYuBor2hv1lYYbE5u1+Tv5oMkgUE0WHSTR71Co6OBOBT1/MSj0bMrAPiibWcUVTucLOKGg==
 
-react-intl@^12.2.4:
-  version "12.2.4"
-  resolved "https://registry.yarnpkg.com/react-intl/-/react-intl-12.2.4.tgz#b3c2c35d02369ca31e3db3c7d2ec3d61a8a8bc93"
-  integrity sha512-H/OAOsYBVwSGcQjJ9QfLy8CRPaj5BgT4kQWdtTqIiBagUhqqDGA0JrhUnRB/dGwT03cqVaRJFfRBxbiIeXA0Ow==
+react-intl@^13.0.0:
+  version "13.0.0"
+  resolved "https://registry.yarnpkg.com/react-intl/-/react-intl-13.0.0.tgz#6c09da1660728dfdb15e3e2e654156d937cc9260"
+  integrity sha512-JWHmE/nY69LAQ82EZJVRgZLmohP5SzwLjK28sGxAMx+qoUGiGMGeRpScyaYHx+qAt0SnWnIZIGv/CiFNoBWz4w==
   dependencies:
     "@formatjs/icu-messageformat-parser" "3.5.23"
-    "@formatjs/intl" "6.2.2"
-    intl-messageformat "12.2.2"
+    "@formatjs/intl" "6.2.3"
+    intl-messageformat "13.0.0"
 
 react-is@^16.13.1, react-is@^16.7.0:
   version "16.13.1"
